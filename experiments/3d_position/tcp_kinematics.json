@@ -1,0 +1,356 @@
+{
+  "left": [
+    {
+      "name": "openarm_left_openarm_body_link0_joint",
+      "type": "fixed",
+      "xyz": [
+        0.0,
+        0.031,
+        0.698
+      ],
+      "rpy": [
+        -1.5708,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "openarm_left_joint1",
+      "type": "revolute",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0625
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "openarm_left_joint2",
+      "type": "revolute",
+      "xyz": [
+        -0.0301,
+        0.0,
+        0.06
+      ],
+      "rpy": [
+        -1.57079632679,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "openarm_left_joint3",
+      "type": "revolute",
+      "xyz": [
+        0.0301,
+        0.0,
+        0.06625
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "openarm_left_joint4",
+      "type": "revolute",
+      "xyz": [
+        -0.0,
+        0.0315,
+        0.15375
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "openarm_left_joint5",
+      "type": "revolute",
+      "xyz": [
+        0.0,
+        -0.0315,
+        0.0955
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "openarm_left_joint6",
+      "type": "revolute",
+      "xyz": [
+        0.0375,
+        0.0,
+        0.1205
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "openarm_left_joint7",
+      "type": "revolute",
+      "xyz": [
+        -0.0375,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "openarm_left_hand_joint",
+      "type": "fixed",
+      "xyz": [
+        0.0,
+        0.0,
+        0.1025
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "openarm_left_hand_tcp_joint",
+      "type": "fixed",
+      "xyz": [
+        0.0,
+        0.0,
+        0.14
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "right": [
+    {
+      "name": "openarm_right_openarm_body_link0_joint",
+      "type": "fixed",
+      "xyz": [
+        0.0,
+        -0.031,
+        0.698
+      ],
+      "rpy": [
+        1.5708,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "openarm_right_joint1",
+      "type": "revolute",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0625
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "openarm_right_joint2",
+      "type": "revolute",
+      "xyz": [
+        -0.0301,
+        0.0,
+        0.06
+      ],
+      "rpy": [
+        1.57079632679,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "openarm_right_joint3",
+      "type": "revolute",
+      "xyz": [
+        0.0301,
+        0.0,
+        0.06625
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "openarm_right_joint4",
+      "type": "revolute",
+      "xyz": [
+        -0.0,
+        0.0315,
+        0.15375
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "openarm_right_joint5",
+      "type": "revolute",
+      "xyz": [
+        0.0,
+        -0.0315,
+        0.0955
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "openarm_right_joint6",
+      "type": "revolute",
+      "xyz": [
+        0.0375,
+        0.0,
+        0.1205
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "openarm_right_joint7",
+      "type": "revolute",
+      "xyz": [
+        -0.0375,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "openarm_right_hand_joint",
+      "type": "fixed",
+      "xyz": [
+        0.0,
+        0.0,
+        0.1025
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "openarm_right_hand_tcp_joint",
+      "type": "fixed",
+      "xyz": [
+        0.0,
+        0.0,
+        0.14
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}
