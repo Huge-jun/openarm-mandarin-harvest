@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.zip
+*.tar*
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.parquet
+*.mp4
+data/
+datasets/
+outputs/
+checkpoints/
+logs/
+recovery/
+wandb/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Curated portfolio clips only
+!/docs/media/*.mp4
