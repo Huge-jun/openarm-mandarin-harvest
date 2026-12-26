@@ -1,0 +1,10 @@
+# Camera-free demo
+numpy
+opencv-python
+
+# Recording, ACT and 3D experiments (ROS 2 is installed separately)
+torch
+lerobot
+pyarrow
+Pillow
+PyYAML
